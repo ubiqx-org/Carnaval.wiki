@@ -1,1 +1,1 @@
-Welcome to the psmby wiki!
+Welcome to the Carnaval wiki!

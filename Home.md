@@ -17,8 +17,6 @@ already provide robust SMB1 implementations.
 
 # Notes
 
-  * Pycus
-
 Protocol Notes
   * NBT
   * SMB
